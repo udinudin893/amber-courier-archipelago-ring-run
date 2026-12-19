@@ -48,7 +48,10 @@ export const RUNWAY = {
 export const TUNING = {
   minSpeed: 24, cruiseSpeed: 88, boostSpeed: 118, stallSpeed: 34,
   maxPitch: 0.52, maxRoll: 1.05, turnRate: 0.85,
-  boostSeconds: 4.5, boostRecharge: 0.16,
+  // Boost recharges a touch faster so a missed ring can be recovered
+  // without the run feeling dead while the meter refills.
+  boostSeconds: 4.5, boostRecharge: 0.19,
 };
 
+// Golden-hour sun, low in the west so ring glow reads against the sea.
 export const SUN = { azimuth: -0.95, elevation: 0.34 };
